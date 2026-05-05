@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "CarePaw",
+    "slug": "carepaw",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "scheme": "carepaw",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F7F8F6"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.carepaw"
+    },
+    "android": {
+      "package": "com.example.carepaw"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": ""
+      }
+    }
+  }
+}
